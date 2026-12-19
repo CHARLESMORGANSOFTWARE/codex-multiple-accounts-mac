@@ -1,8 +1,8 @@
-# Two Logins, One Workspace
+# Codex on Mac — Multiple Accounts, One Workspace
 
-**A field guide for people who use personal and professional accounts on one Mac.**
+**Use multiple OpenAI Codex accounts on one Mac to work on the same local project files.**
 
-Start a task in one approved account. Save the work in a local folder. Open that same folder from the other account and pick up from a short, reviewed note. You can do this without copying a profile or uploading a chat archive.
+This macOS guide shows how to open one approved folder with your personal and work accounts, verify edits in both directions, and pass along the next step with a short note. The setup keeps sign-ins and chat histories separate.
 
 ## Choose the right level of continuity
 
